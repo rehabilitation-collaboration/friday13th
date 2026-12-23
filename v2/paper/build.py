@@ -92,8 +92,12 @@ def main() -> None:
     data["month_min"], data["month_max"] = min(ratios), max(ratios)
     last = data["months"][-1]
     data["n_13dec"], data["late_13dec"] = last["count"], last["late"]
-    every = [data[k]["ratio"] for k in ("main", "no_holidays", "adjusted", "prefecture_model", "prefecture_model_first_covariates")]
-    data["all_min"], data["all_max"] = min(every), max(every)
+    data["other"] = json.loads((RESULTS.parent / "other_fits.json").read_text())
+    words = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five"}
+    data["other"]["fits_word"] = words[data["other"]["fits"]].capitalize()
+    data["other"]["fits_low"] = words[data["other"]["fits"]]
+    data["other"]["above_word_cap"] = words[data["other"]["intervals_above_1"]].capitalize()
+    data["other"]["above_word"] = words[data["other"]["intervals_above_1"]]
     text = fill((HERE / "template.md").read_text(encoding="utf-8"), data)
     left = re.findall(r"\{\{.*?\}\}", text)
     if left:

@@ -9,13 +9,13 @@ From the repository root, with Python 3.14 and the packages in `v2/requirements.
 
 ```
 python -I -B v2/run.py &&
+python -I -B v2/other_fits.py &&
 python -I -B v2/report.py &&
 python -I v2/paper/build.py
 ```
 
 `run.py` writes `results/results.json`. `report.py` makes the table and the figure. `paper/build.py` fills the numbers into
-`paper/template.md` and writes the manuscript and its PDF. `run.py` also reads the cloud scores of the first version
-(`data/processed/cloud_by_prefecture_daily.parquet`) for the one fit with its covariates.
+`paper/template.md` and writes the manuscript and its PDF. `other_fits.py` is described below.
 
 ## Data
 
@@ -30,8 +30,23 @@ python -I v2/paper/build.py
 download and are not copied here, and from `data/processed/weather_by_prefecture_daily.parquet` and
 `data/jp_holidays_2019_2024.csv` of this repository. The weather values are daily values of the Japan Meteorological Agency.
 
-## Results not used in the paper
+## Fits of the main model of the first version
 
-The audit of the first version ran the prefecture model with the late reports of 2024 estimated from earlier years. With the
-covariates of the first version and a term for each month of each year, it gave 1.05 (1.01 to 1.09) for Friday the 13th against
-other Fridays.
+The first version's main model was a negative binomial model of daily counts in the 47 prefectures. `other_fits.py` corrects it.
+Its terms are the 13th of any month, Friday the 13th, prefecture, weekday, each month of each year, holidays, Obon, New Year
+(29 December to 3 January), and log rain and snow. The sum of the first two terms gives the ratio of Friday the 13th to other
+Fridays. The 15 prefecture-days without rain data (145 accidents) are left out. Standard errors are clustered by prefecture and date.
+The other fits add the cloud scores of the first version, which were given to words in weather summaries (missing values set to
+the median), or its shorter New Year period.
+
+| Fit | Ratio (95% CI) |
+|---|---|
+| Corrected model | 1.03 (0.99 to 1.07) |
+| Cloud scores added | 1.04 (1.00 to 1.07) |
+| New Year as 1 to 3 January only | 1.04 (1.00 to 1.08) |
+| Both | 1.05 (1.01 to 1.08) |
+
+The corrected model was also fitted with each other date from the 5th to the 28th in place of the 13th. Four of these 23 dates had
+P < 0.05 for their Fridays. Either the intervals are too narrow or some dates differ for other reasons.
+The audit of the first version, with the late reports of 2024 estimated, gave 1.05 (1.01 to 1.09) for the last fit. Without the
+2025 file the last fit gives 1.06 (1.02 to 1.10).
