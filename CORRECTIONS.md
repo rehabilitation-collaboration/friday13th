@@ -5,9 +5,9 @@ Each row the audit asked to fix, where it was fixed, and what was done.
 | Row | Where | What was done |
 |---|---|---|
 | dot-friday13th-02 | Fixed in the analysis | The reported ratio of 1.02 was the extra effect of Friday the 13th beyond that of any 13th, not a comparison with other Fridays. The main analysis now compares Friday the 13th with the other Fridays of the same month. |
-| dot-friday13th-01 | Fixed in the analysis | The main model had a term for the 13th of any month that the text did not mention. That model is no longer used for conclusions. v2/README.md lists its terms. |
-| dot-friday13th-03 | Fixed in the analysis | Missing cloud values were filled with a median although the text said that such days were left out. Cloud values are now used only in two fits of the old model that the paper does not draw conclusions from. |
-| sweep-A-friday13th-01 | Fixed in the analysis | New Year meant 29 December to 3 January in one analysis and 1 to 3 January in another. It is now 29 December to 3 January, except in two fits of the old model that are reported for comparison. |
+| dot-friday13th-01 | Fixed in the analysis | The main model had a term for the 13th of any month that the text did not mention. That model is corrected and is now the third sensitivity analysis. v2/README.md lists its terms. |
+| dot-friday13th-03 | Fixed in the analysis | Missing cloud values were filled with a median although the text said that such days were left out. Cloud values are now used only in two added fits of the third sensitivity analysis. |
+| sweep-A-friday13th-01 | Fixed in the analysis | New Year meant 29 December to 3 January in one analysis and 1 to 3 January in another. It is now 29 December to 3 January, except in two added fits of the third sensitivity analysis. |
 | sweep-B-friday13th-01 | Fixed in the analysis | Accidents of late 2024 that were reported in 2025 were missing. They are now counted from the 2025 file. |
 | sweep-B-friday13th-02 | Fixed in the analysis | Days before national holidays were left out as if they were holidays. The official list of holidays is now used. |
 | sweep-C-friday13th-01 | Fixed in the analysis | The text said that the choice of season terms made almost no difference. A term for each month of each year does change the estimate. The analyses of the paper now have it. |
@@ -48,7 +48,7 @@ Each row the audit asked to fix, where it was fixed, and what was done.
 | sweep-D-friday13th-11 | Claim removed | The abstract registered with the first version lacked most of its results. The abstract is rewritten. |
 | sweep-D-friday13th-12 | Claim removed | The fear of 13 in Japan was described differently in the paper and the repository, without a source. The classification is removed. |
 | sweep-A-friday13th-02 | Claim removed | The terms of some models were described wrongly. Those models are removed. |
-| sweep-A-friday13th-03 | Claim removed | The cloud values were scores given to words in weather summaries, not observations. They are used only in fits that the paper does not draw conclusions from. |
+| sweep-A-friday13th-03 | Claim removed | The cloud values were scores given to words in weather summaries, not observations. They are now used only in two added fits of the third sensitivity analysis, and Methods say that they are not observations. |
 | sweep-B-friday13th-03 | Claim removed | The national cloud value linked many accidents to stations in other regions. It is removed. |
 | sweep-C-friday13th-02 | Claim removed | A spline was said to be impossible to fit. The failure came from the code. The statement is removed. |
 | sweep-C-friday13th-04 | Claim removed | The smallest detectable difference was that of a simple test, which the text did not say. It is removed, and the intervals are given. |

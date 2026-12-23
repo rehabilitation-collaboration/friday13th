@@ -1,4 +1,4 @@
-"""Fits of the main model of the first version after correction: daily counts in 47 prefectures. The paper gives only their range.
+"""Fits of the main model of the first version after correction: daily counts in 47 prefectures. The third sensitivity analysis of the paper.
 Reads data/daily.csv, data/panel.csv.gz and the cloud scores of the first version; writes results/other_fits.json.
 Usage (from the repository root): python -I -B v2/other_fits.py"""
 import json
