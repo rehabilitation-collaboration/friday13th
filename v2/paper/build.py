@@ -94,9 +94,10 @@ def main() -> None:
     data["n_13dec"], data["late_13dec"] = last["count"], last["late"]
     data["other"] = json.loads((RESULTS.parent / "other_fits.json").read_text())
     words = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five"}
-    data["other"]["fits_word"] = words[data["other"]["fits"]].capitalize()
     data["other"]["fits_low"] = words[data["other"]["fits"]]
-    data["other"]["above_word_cap"] = words[data["other"]["intervals_above_1"]].capitalize()
+    data["other"]["false_word"] = words[data["other"]["prefecture_model"]["other_days_p_below_05"]]
+    v = data["other"]["variants"]
+    data["other"]["cloud"], data["other"]["short"], data["other"]["both"] = v["cloud scores added"], v["New Year as 1 to 3 January only"], v["both"]
     data["other"]["above_word"] = words[data["other"]["intervals_above_1"]]
     text = fill((HERE / "template.md").read_text(encoding="utf-8"), data)
     left = re.findall(r"\{\{.*?\}\}", text)

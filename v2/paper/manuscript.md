@@ -10,7 +10,7 @@ Corresponding author: Mizuki Shirai, rehabilitation.collaboration@gmail.com. ORC
 
 Date of this notice: 24 December 2026.
 
-This article replaces the version posted on SSRN on 27 July 2026 (abstract 7170660), which is retracted. That version concluded that the evidence supported no effect in any country and that Japanese roads are no more dangerous on Friday the 13th. Its results did not support this. Its text called the main estimate a comparison with other Fridays, which it was not. It missed accidents of late 2024 that were reported in the next year, called subgroups pre-specified when they were not, did not say that two of its calculations showed a significant increase, and misdescribed several earlier studies. The finding that no clear increase was seen remains. The first version is kept in the public repository (see Data and code availability) under the tag v1.0-as-posted, and CORRECTIONS.md there lists the corrected items.
+This article replaces the version posted on SSRN on 27 July 2026 (abstract 7170660), which is retracted. That version concluded that the evidence supported no effect in any country and that Japanese roads are no more dangerous on Friday the 13th. Its results did not support this. Its text called the main estimate a comparison with other Fridays, which it was not. It missed accidents of late 2024 that were reported in the next year, called subgroups pre-specified when they were not, did not say that two of its calculations, now removed, showed a significant increase, and misdescribed several earlier studies. The finding that no clear increase was seen remains. The first version is kept in the public repository (see Data and code availability) under the tag v1.0-as-posted, and CORRECTIONS.md there lists the corrected items.
 
 End of Notice.
 
@@ -20,9 +20,9 @@ Background: Studies in Europe gave different answers on whether traffic injuries
 
 Methods: We counted 1,893,589 road accidents with death or injury from 2019 to 2024 in the open data of the Japanese police. The ten Friday the 13ths were compared with the other three Fridays of the same months by conditional Poisson regression, with standard errors clustered by month.
 
-Results: There were on average 1,041 accidents on Friday the 13th and 1,022 on the other Fridays (ratio 1.02, 95% CI 0.93 to 1.11). The ratio was 1.04 (0.96 to 1.12) without holiday periods and 1.04 (0.97 to 1.12) after adjustment for holidays and weather. For fatal accidents it was 1.24 (0.92 to 1.68), with 99 fatal accidents on the ten Friday the 13ths. Two of four corrected fits of the first version's main model gave intervals above 1 (ratios up to 1.05).
+Results: There were on average 1,041 accidents on Friday the 13th and 1,022 on the other Fridays (ratio 1.02, 95% CI 0.93 to 1.11). The ratio was 1.04 (0.96 to 1.12) without holiday periods and 1.04 (0.97 to 1.12) after adjustment for holidays and weather. For fatal accidents it was 1.24 (0.92 to 1.68), with 99 fatal accidents on the ten Friday the 13ths. The first version's model of daily counts in 47 prefectures, once corrected, gave ratios of 1.03 to 1.05 depending on the covariates, and two of four intervals lay above 1.
 
-Conclusions: No clear increase in injury accidents was seen on Friday the 13th in Japan. With only ten such days, an increase of up to about 10% cannot be excluded, but larger increases are unlikely. Fatal accidents were too few to judge. The study does not show whether beliefs about the day affect accidents.
+Conclusions: No clear increase in injury accidents was seen on Friday the 13th in Japan. With only ten such days, an increase of about 10% cannot be excluded. Fatal accidents were too few to judge. The study does not show whether beliefs about the day affect accidents.
 
 Keywords: Friday the 13th; road traffic accidents; superstition; case-crossover; Japan.
 
@@ -38,7 +38,7 @@ We therefore ask a simpler question. Were there more injury accidents on Friday 
 
 ### Data
 
-We used the main records of the National Police Agency open data [6], one record for each road accident in which a person was killed or injured. Fatal accidents are those with a death within 24 hours. Accidents with property damage only are not included. Accidents reported late appear in the file of the next year. We therefore read the files for 2019 to 2025 and counted every accident in them that happened from 1 January 2019 to 31 December 2024. The 2025 file added 8,714 accidents of 2024, including 131 of the 994 on Friday 13 December 2024. No accident was left out of these counts. The report follows the STROBE and RECORD statements where they apply [7,8].
+We used the main records of the National Police Agency open data [6], one record for each road accident in which a person was killed or injured. Fatal accidents are those with a death within 24 hours. Accidents with property damage only are not included. Accidents reported late appear in the file of the next year. We therefore read the files for 2019 to 2025 and counted every accident in them that happened from 1 January 2019 to 31 December 2024. The 2025 file added 8,714 accidents of 2024, including 131 of the 994 on Friday 13 December 2024. The report follows the STROBE and RECORD statements where they apply [7,8].
 
 ### Comparison
 
@@ -48,13 +48,13 @@ The same calculation was made for fatal and non-fatal accidents, day and night, 
 
 ### Sensitivity analyses
 
-One Friday the 13th, in August 2021, fell in Obon, a holiday period with fewer accidents. First, we left out Fridays that were national holidays, in Obon (13 to 16 August) or in the New Year period (29 December to 3 January). Second, we kept all 313 Fridays and adjusted for these three kinds of day and for daily rain and snow, with a term for each month. Rain and snow were daily values of the Japan Meteorological Agency for each prefecture, taken as log(1 + mm) and log(1 + cm) and averaged with weights for the number of accidents.
+One Friday the 13th, in August 2021, fell in Obon, a holiday period with fewer accidents. First, we left out Fridays that were national holidays, in Obon (13 to 16 August) or in the New Year period (29 December to 3 January). Second, we kept all 313 Fridays and adjusted for these three kinds of day and for daily rain and snow, with a term for each month. Rain and snow were daily values of the Japan Meteorological Agency for each prefecture, taken as log(1 + mm) and log(1 + cm) and averaged with weights for the accidents of each prefecture in the six years.
 
 ### Changes from the first version
 
-These analyses were not registered. They were fixed in writing before they were run, but after the results of the first version and of an audit of it were known. The audit had already given a main ratio of 1.02, with the late reports of 2024 estimated. The choice of analyses was therefore not blind to the results.
+These analyses were not registered. They were fixed in writing before they were run, but after the results of the first version and of an audit of it were known. With the late reports of 2024 estimated, the audit had already given a main ratio of 1.02, and 1.05 (1.01 to 1.09) from the prefecture model below.
 
-The main model of the first version, for daily counts in the 47 prefectures, was also corrected. Four fits gave ratios of 1.03 to 1.05, and two of the intervals lay above 1. The result depended on the choice of covariates. The fit with the lowest ratio, applied to other dates of the month, gave P < 0.05 for 4 of 23. Its intervals may be too narrow, or some dates may differ for other reasons. We therefore do not draw conclusions from it. All fits are in the repository.
+The main model of the first version was a negative binomial model of daily counts in the 47 prefectures. We corrected it to compare Friday the 13th with other Fridays and to have a term for each month of each year. Three more fits, added after the other results, used the first version's cloud scores, its shorter New Year period, or both. The scores were given to words in weather summaries and are not observations. The terms and exclusions are in v2/README.md of the repository.
 
 ## Results
 
@@ -64,13 +64,15 @@ Without holiday periods, nine Friday the 13ths remained and the ratio was 1.04 (
 
 For fatal accidents the ratio was 1.24 (0.92 to 1.68). All eight group intervals included 1 (Table 1).
 
+The corrected prefecture model gave 1.03 (0.99 to 1.07). It gave 1.04 (0.999 to 1.08) with the shorter New Year period, 1.04 (1.002 to 1.07) with the cloud scores and 1.05 (1.01 to 1.08) with both. When the first of these fits was made for each of the 23 other dates from the 5th to the 28th, four had P < 0.05. The intervals may be too narrow, or some dates may differ for other reasons. We therefore draw no conclusions from this model.
+
 ## Discussion
 
-Injury accidents in Japan were not clearly more frequent on Friday the 13th than on the other Fridays of the same months. The intervals include no difference and increases of up to about 10%. They do not include an increase as large as that of hospital admissions in the English study, 44% [1], although admissions and accidents are not the same measure.
+Injury accidents in Japan were not clearly more frequent on Friday the 13th than on the other Fridays of the same months. The intervals of the main and sensitivity analyses include both no difference and an increase of about 10%. Two fits of the prefecture model suggested a small increase, but only with the cloud scores. None of the intervals includes an increase as large as that of hospital admissions in the English study, 44% [1], although admissions and accidents are not the same measure.
 
-A result without a clear difference is not evidence that the day is safe, or that it has no effect in other countries. It also does not show that culture explains the English or Finnish results, because we measured neither beliefs nor behaviour and had no comparison country.
+A result without a clear difference is not evidence that the day is safe, or that it has no effect in other countries. It also does not show that culture explains the English or Finnish results.
 
-Fatal accidents were too few for a conclusion. The interval includes both no difference and an increase of two thirds. The Finnish study found its increase in deaths of women [2], and the data we used do not record sex.
+Fatal accidents were too few for a conclusion. The Finnish study found its increase in deaths of women [2], and the data we used do not record sex.
 
 This study has three main limitations. First, there were only ten Friday the 13ths, and the monthly ratios ranged widely. Second, we counted accidents, not accidents per distance driven. If people drive less on the day, the risk per trip could be higher than the counts suggest. Third, the period includes the COVID-19 pandemic.
 
@@ -86,7 +88,7 @@ This study has three main limitations. First, there were only ten Friday the 13t
 
 **Funding:** This research received no external funding.
 
-**Data and code availability:** The daily counts, weather data, code and results are in https://github.com/rehabilitation-collaboration/friday13th, those of this version in the folder v2. The accident records are available from the National Police Agency [6].
+**Data and code availability:** The daily counts, weather data, code and results are in https://github.com/rehabilitation-collaboration/friday13th, those of this version in the folder v2, except the cloud scores, which are in data/processed. The accident records are available from the National Police Agency [6].
 
 ## References
 
