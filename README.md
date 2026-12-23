@@ -1,5 +1,9 @@
 # Friday the 13th Has No Bite in Japan
 
+> **Retracted and replaced (December 2026).** The first version of this paper (SSRN 7170660) concluded that Friday the 13th has no effect in any country, which its results did not support, and is retracted. The replacement, its data, code and numbers are in [`v2/`](v2/README.md); the corrected items are listed in [`CORRECTIONS.md`](CORRECTIONS.md). The first version as posted is kept under the tag `v1.0-as-posted`.
+>
+> Everything below this notice, and the files outside `v2/` other than `CORRECTIONS.md`, belong to the first version and are kept unchanged for the record, including their errors.
+
 A Natural Cultural Control Study of 1.9 Million Traffic Accidents
 
 ## Overview
