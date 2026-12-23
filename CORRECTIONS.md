@@ -6,8 +6,8 @@ Each row the audit asked to fix, where it was fixed, and what was done.
 |---|---|---|
 | dot-friday13th-02 | Fixed in the analysis | The reported ratio of 1.02 was the extra effect of Friday the 13th beyond that of any 13th, not a comparison with other Fridays. The main analysis now compares Friday the 13th with the other Fridays of the same month. |
 | dot-friday13th-01 | Fixed in the analysis | The main model had a term for the 13th of any month that the text did not mention. That model is no longer used for conclusions. v2/README.md lists its terms. |
-| dot-friday13th-03 | Fixed in the analysis | Missing cloud values were filled with a median although the text said that such days were left out. Cloud cover is no longer used in the analyses of the paper. |
-| sweep-A-friday13th-01 | Fixed in the analysis | New Year meant 29 December to 3 January in one analysis and 1 to 3 January in another. It is now 29 December to 3 January in all analyses of the paper. |
+| dot-friday13th-03 | Fixed in the analysis | Missing cloud values were filled with a median although the text said that such days were left out. Cloud values are now used only in two fits of the old model that the paper does not draw conclusions from. |
+| sweep-A-friday13th-01 | Fixed in the analysis | New Year meant 29 December to 3 January in one analysis and 1 to 3 January in another. It is now 29 December to 3 January, except in two fits of the old model that are reported for comparison. |
 | sweep-B-friday13th-01 | Fixed in the analysis | Accidents of late 2024 that were reported in 2025 were missing. They are now counted from the 2025 file. |
 | sweep-B-friday13th-02 | Fixed in the analysis | Days before national holidays were left out as if they were holidays. The official list of holidays is now used. |
 | sweep-C-friday13th-01 | Fixed in the analysis | The text said that the choice of season terms made almost no difference. A term for each month of each year does change the estimate. The analyses of the paper now have it. |

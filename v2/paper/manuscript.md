@@ -68,11 +68,11 @@ The corrected prefecture model gave 1.03 (0.99 to 1.07). It gave 1.04 (0.999 to 
 
 ## Discussion
 
-Injury accidents in Japan were not clearly more frequent on Friday the 13th than on the other Fridays of the same months. The intervals of the main and sensitivity analyses include both no difference and an increase of about 10%. Two fits of the prefecture model suggested a small increase, but only with the cloud scores. None of the intervals includes an increase as large as that of hospital admissions in the English study, 44% [1], although admissions and accidents are not the same measure.
+Injury accidents in Japan were not clearly more frequent on Friday the 13th than on the other Fridays of the same months. The intervals of the main and sensitivity analyses include both no difference and an increase of about 10%. Two fits of the prefecture model suggested a small increase, but only with the cloud scores. None of these intervals for all injury accidents includes an increase as large as that of hospital admissions in the English study, 44% [1], although admissions and accidents are not the same measure.
 
 A result without a clear difference is not evidence that the day is safe, or that it has no effect in other countries. It also does not show that culture explains the English or Finnish results.
 
-Fatal accidents were too few for a conclusion. The Finnish study found its increase in deaths of women [2], and the data we used do not record sex.
+Fatal accidents were too few for a conclusion. The interval includes both no difference and an increase of two thirds. The Finnish study found its increase in deaths of women [2], and the data we used do not record sex.
 
 This study has three main limitations. First, there were only ten Friday the 13ths, and the monthly ratios ranged widely. Second, we counted accidents, not accidents per distance driven. If people drive less on the day, the risk per trip could be higher than the counts suggest. Third, the period includes the COVID-19 pandemic.
 
