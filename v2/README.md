@@ -48,5 +48,4 @@ the median), or its shorter New Year period.
 
 The corrected model was also fitted with each other date from the 5th to the 28th in place of the 13th. Four of these 23 dates had
 P < 0.05 for their Fridays. Either the intervals are too narrow or some dates differ for other reasons.
-The audit of the first version, with the late reports of 2024 estimated, gave 1.05 (1.01 to 1.09) for the last fit. Without the
-2025 file the last fit gives 1.06 (1.02 to 1.10).
+The audit of the first version, with the late reports of 2024 estimated, gave 1.05 (1.01 to 1.09) for the last fit.
