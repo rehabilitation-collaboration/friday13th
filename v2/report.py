@@ -11,6 +11,14 @@ LABEL = {"fatal": "Fatal accidents", "injury": "Non-fatal injury accidents", "da
          "mid_high": "First party aged 45 to 64", "older": "First party aged 65 or older"}
 table("table1.md", ["Accidents", "Total on the ten Friday the 13ths", "Mean per Friday the 13th", "Mean per other Friday, same months", "Ratio (95% CI)"],
       [[n, format(r["accidents_on_13th"], ","), "%.1f" % r["mean_13th"], "%.1f" % r["mean_other"], ci(r)] for n, r in [("All", D["main"])] + [(LABEL[g], D["groups"][g]) for g in LABEL]])
+table("table2.md", ["Item", "First version", "This version", "When"],
+      [["Main comparison", "Effect of Friday the 13th beyond that of any 13th", "Friday the 13th against the other Fridays of the same month", "Before"],
+       ["Accidents of late 2024 in the 2025 file", "Missed", "Counted", "Before"],
+       ["Prefecture model, ratio reported", "Term for Friday the 13th alone", "That term and the term for the 13th combined", "Before"],
+       ["Prefecture model, month", "Separate terms for year and month", "A term for each month of each year", "Before"],
+       ["Prefecture model, weather", "Rain, snow and snow depth as measured, and cloud scores", "Logarithms of rain and snow", "Before"],
+       ["Prefecture model, New Year period", "1 to 3 January", "29 December to 3 January", "Before"],
+       ["Three more fits of the prefecture model", "None", "With cloud scores, a New Year period of 1 to 3 January, or both", "After the other results"]])
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False}); fig, ax = plt.subplots(figsize=(6.4, 3.4))
 for i, m in enumerate(D["months"]):
     ax.plot(m["others"], [i] * 3, "o", mfc="white", mec="0.45", ms=6, label=None if i else "Other Fridays of the month"); ax.plot(m["count"], i, "D", color="#c0502d", ms=6, label=None if i else "Friday the 13th")
