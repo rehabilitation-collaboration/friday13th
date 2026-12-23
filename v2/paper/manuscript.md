@@ -20,7 +20,7 @@ Background: Studies in Europe gave different answers on whether traffic injuries
 
 Methods: We counted 1,893,589 road accidents with death or injury from 2019 to 2024 in the open data of the Japanese police. The ten Friday the 13ths were compared with the other three Fridays of the same months by conditional Poisson regression, with standard errors clustered by month.
 
-Results: There were on average 1,041 accidents on Friday the 13th and 1,022 on the other Fridays (ratio 1.02, 95% CI 0.93 to 1.11). The ratio was 1.04 (0.96 to 1.12) without holiday periods, 1.04 (0.97 to 1.12) after adjustment for holidays and weather, and 1.03 (0.99 to 1.07) in a model of daily counts in the 47 prefectures. With the covariates of the first version, this model gave up to 1.05 (1.01 to 1.08). For fatal accidents it was 1.24 (0.92 to 1.68), with 99 fatal accidents on the ten Friday the 13ths.
+Results: There were on average 1,041 accidents on Friday the 13th and 1,022 on the other Fridays (ratio 1.02, 95% CI 0.93 to 1.11). The ratio was 1.04 (0.96 to 1.12) without holiday periods, 1.04 (0.97 to 1.12) after adjustment for holidays and weather, and 1.03 (0.99 to 1.07) in a model of daily counts in the 47 prefectures. Fits added later, with the covariates of the first version, gave up to 1.05 (1.01 to 1.08). The ratio for fatal accidents was 1.24 (0.92 to 1.68), with 99 fatal accidents on the ten Friday the 13ths.
 
 Conclusions: No clear increase in injury accidents was seen on Friday the 13th in Japan. With only ten such days, an increase of about 10% cannot be excluded. Fatal accidents were too few to judge. The study does not show whether beliefs about the day affect accidents.
 
@@ -68,7 +68,7 @@ For fatal accidents the ratio was 1.24 (0.92 to 1.68). All eight group intervals
 
 ## Discussion
 
-Injury accidents in Japan were not clearly more frequent on Friday the 13th than on the other Fridays of the same months. The main interval includes both no difference and an increase of about 10%, and the sensitivity analyses gave ratios of 1.03 to 1.05. A small increase is therefore possible. None of these intervals for all injury accidents includes an increase as large as that of hospital admissions in the English study, 44% [1], although admissions and accidents are not the same measure.
+Injury accidents in Japan were not clearly more frequent on Friday the 13th than on the other Fridays of the same months. The main interval includes both no difference and an increase of about 10%. The three planned sensitivity analyses gave ratios of 1.03 to 1.04, and two of the fits added later had intervals just above 1. A small increase is therefore possible. None of these intervals for all injury accidents includes an increase as large as that of hospital admissions in the English study, 44% [1], although admissions and accidents are not the same measure.
 
 A result without a clear difference is not evidence that the day is safe, or that it has no effect in other countries. It also does not show that culture explains the English or Finnish results.
 
