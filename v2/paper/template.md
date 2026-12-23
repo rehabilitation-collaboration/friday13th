@@ -54,7 +54,7 @@ Third, we fitted a corrected form of the main model of the first version (Table 
 
 ### Changes from the first version
 
-These analyses were not registered. They were fixed in writing before they were run, but after the results of the first version and of an audit of it were known. The audit had estimated the late reports of 2024. It had already given a main ratio of 1.02, and 1.05 (1.01 to 1.09) from the prefecture model with a term for each month of each year and all other covariates of the first version. Table 2 lists the changes.
+These analyses were not registered. They were fixed in writing before they were run, but after the results of the first version and of an audit of it were known. The audit had estimated the late reports of 2024. It had already given a main ratio of 1.02, and 1.05 (1.01 to 1.09) from the prefecture model with a term for each month of each year and all other covariates of the first version. Table 2 lists the main changes; CORRECTIONS.md in the repository lists every corrected item.
 
 After the results of all these analyses were known, we fitted the prefecture model three more times. We added cloud scores, replaced the New Year period by 1 to 3 January, or did both. The cloud scores are values given to words in weather summaries, not observations.
 
@@ -113,7 +113,7 @@ This study has three main limitations. First, there were only ten Friday the 13t
 
 [[Table 1: ../results/table1.md]]
 
-**Table 2.** Changes from the first version. Changes marked as before were fixed before the analyses of this version were run.
+**Table 2.** Main changes from the first version. Changes marked as before were fixed before the analyses of this version were run.
 
 [[Table 2: ../results/table2.md]]
 

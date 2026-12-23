@@ -12,7 +12,9 @@ LABEL = {"fatal": "Fatal accidents", "injury": "Non-fatal injury accidents", "da
 table("table1.md", ["Accidents", "Total on the ten Friday the 13ths", "Mean per Friday the 13th", "Mean per other Friday, same months", "Ratio (95% CI)"],
       [[n, format(r["accidents_on_13th"], ","), "%.1f" % r["mean_13th"], "%.1f" % r["mean_other"], ci(r)] for n, r in [("All", D["main"])] + [(LABEL[g], D["groups"][g]) for g in LABEL]])
 table("table2.md", ["Item", "First version", "This version", "When"],
-      [["Main comparison", "Effect of Friday the 13th beyond that of any 13th", "Friday the 13th against the other Fridays of the same month", "Before"],
+      [["Main model", "Negative binomial model of the 47 prefectures", "Conditional Poisson model of the Fridays, a secondary analysis in the first version", "Before"],
+       ["Main comparison", "Effect of Friday the 13th beyond that of any 13th", "Friday the 13th against the other Fridays of the same month", "Before"],
+       ["Eight groups", "National negative binomial models of all Fridays (Poisson for fatal accidents)", "Same calculation as the main comparison", "Before"],
        ["Accidents of late 2024 in the 2025 file", "Missed", "Counted", "Before"],
        ["Prefecture model, ratio reported", "Term for Friday the 13th alone", "That term and the term for the 13th combined", "Before"],
        ["Prefecture model, month", "Separate terms for year and month", "A term for each month of each year", "Before"],
