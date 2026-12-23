@@ -20,7 +20,7 @@ Background: Studies in Europe gave different answers on whether traffic injuries
 
 Methods: We counted 1,893,589 road accidents with death or injury from 2019 to 2024 in the open data of the Japanese police. The ten Friday the 13ths were compared with the other three Fridays of the same months by conditional Poisson regression, with standard errors clustered by month.
 
-Results: There were on average 1,041 accidents on Friday the 13th and 1,022 on the other Fridays (ratio 1.02, 95% CI 0.93 to 1.11). The ratio was 1.04 (0.96 to 1.12) without holiday periods, 1.04 (0.97 to 1.12) after adjustment for holidays and weather, and 1.03 (0.99 to 1.07) in a model of daily counts in the 47 prefectures. Fits added later, with the covariates of the first version, gave up to 1.05 (1.01 to 1.08). The ratio for fatal accidents was 1.24 (0.92 to 1.68), with 99 fatal accidents on the ten Friday the 13ths.
+Results: There were on average 1,041 accidents on Friday the 13th and 1,022 on the other Fridays (ratio 1.02, 95% CI 0.93 to 1.11). The ratio was 1.04 (0.96 to 1.12) without holiday periods, 1.04 (0.97 to 1.12) after adjustment for holidays and weather, and 1.03 (0.99 to 1.07) in a model of daily counts in the 47 prefectures. Three more fits of that model with other covariates, added after these results, gave 1.04 to 1.05, two of them with intervals just above 1. The ratio for fatal accidents was 1.24 (0.92 to 1.68), with 99 fatal accidents on the ten Friday the 13ths.
 
 Conclusions: No clear increase in injury accidents was seen on Friday the 13th in Japan. With only ten such days, an increase of about 10% cannot be excluded. Fatal accidents were too few to judge. The study does not show whether beliefs about the day affect accidents.
 
@@ -50,25 +50,29 @@ The same calculation was made for fatal and non-fatal accidents, day and night, 
 
 One Friday the 13th, in August 2021, fell in Obon, a holiday period with fewer accidents. First, we left out Fridays that were national holidays, in Obon (13 to 16 August) or in the New Year period (29 December to 3 January). Second, we kept all 313 Fridays and adjusted for these three kinds of day and for daily rain and snow, with a term for each month. Rain and snow were daily values of the Japan Meteorological Agency for each prefecture, taken as log(1 + mm) and log(1 + cm) and averaged with weights for the accidents of each prefecture in the six years.
 
-Third, we corrected the main model of the first version, a negative binomial model of daily counts in the 47 prefectures. It now compares Friday the 13th with other Fridays and has a term for each month of each year. As a check, the same model was fitted to the 23 other dates from the 5th to the 28th. All terms are in v2/README.md of the repository.
+Third, we refitted the main model of the first version, a negative binomial model of daily counts in the 47 prefectures. It has terms for the 13th of any month, Friday the 13th, weekday, prefecture, each month of each year, the three kinds of holiday, rain and snow. The first version reported the term for Friday the 13th alone, which is the effect beyond that of any 13th. We combined it with the term for the 13th to compare Friday the 13th with other Fridays. Standard errors were clustered by prefecture and date. As a check, the same model was fitted to the 23 other dates from the 5th to the 28th.
 
 ### Changes from the first version
 
-These analyses were not registered. They were fixed in writing before they were run, but after the results of the first version and of an audit of it were known. With the late reports of 2024 estimated, the audit had already given a main ratio of 1.02, and 1.05 (1.01 to 1.09) from the prefecture model with the covariates of the first version.
+These analyses were not registered. They were fixed in writing before they were run, but after the results of the first version and of an audit of it were known. With the late reports of 2024 estimated, the audit had already given a main ratio of 1.02, and 1.05 (1.01 to 1.09) from the prefecture model with cloud scores and a New Year period of 1 to 3 January.
 
-After the other results, we also fitted the prefecture model with these covariates: cloud scores, a shorter New Year period, or both. The scores were given to words in weather summaries and are not observations.
+After the results of all these analyses were known, we fitted the prefecture model three more times, with covariates that the first version had used. These were cloud scores, a New Year period of 1 to 3 January only, and both. The cloud scores are values given to words in weather summaries, not observations.
 
 ## Results
 
 There were 1,893,589 injury accidents in 2,192 days. On the ten Friday the 13ths there were 10,413, or 1041.3 per day, against 1021.7 on the other Fridays of the same months. The ratio was 1.02 (95% CI 0.93 to 1.11; P = 0.60 by rearrangement). The monthly ratios ranged from 0.75 in August 2021 to 1.20 in January 2023 (Figure 1).
 
-Without holiday periods, nine Friday the 13ths remained and the ratio was 1.04 (0.96 to 1.12). With adjustment for holidays, rain and snow it was 1.04 (0.97 to 1.12). The prefecture model gave 1.03 (0.99 to 1.07). With the covariates of the first version it gave 1.04 to 1.05, and the two intervals with cloud scores lay above 1 (1.002 to 1.074 and 1.009 to 1.084). However, this model also gave P < 0.05 for four of the 23 other dates. Its intervals may be too narrow, or some dates may differ for other reasons.
+Without holiday periods, nine Friday the 13ths remained and the ratio was 1.04 (0.96 to 1.12). With adjustment for holidays, rain and snow it was 1.04 (0.97 to 1.12). The prefecture model gave 1.03 (0.99 to 1.07). The same model gave P < 0.05 for four of the 23 other dates, so its intervals may be too narrow, or some dates may differ for other reasons.
+
+The three fits added later gave 1.04 to 1.05. The two with cloud scores had intervals above 1 (1.002 to 1.074 and 1.009 to 1.084). These three were not tried on the other dates.
 
 For fatal accidents the ratio was 1.24 (0.92 to 1.68). All eight group intervals included 1 (Table 1).
 
 ## Discussion
 
-Injury accidents in Japan were not clearly more frequent on Friday the 13th than on the other Fridays of the same months. The main interval includes both no difference and an increase of about 10%. The three planned sensitivity analyses gave ratios of 1.03 to 1.04, and two of the fits added later had intervals just above 1. A small increase is therefore possible. None of these intervals for all injury accidents includes an increase as large as that of hospital admissions in the English study, 44% [1], although admissions and accidents are not the same measure.
+Injury accidents in Japan were not clearly more frequent on Friday the 13th than on the other Fridays of the same months. The main interval includes both no difference and an increase of about 10%, and the three planned sensitivity analyses agree with it. Two of the three fits added later had intervals just above 1, so a small increase is possible.
+
+An English study found 44% more hospital admissions on Friday the 13th [1]. Our main interval does not include an increase that large, although admissions and accidents are not the same measure.
 
 A result without a clear difference is not evidence that the day is safe, or that it has no effect in other countries. It also does not show that culture explains the English or Finnish results.
 
