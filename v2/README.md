@@ -14,7 +14,7 @@ python -I -B v2/report.py &&
 python -I v2/paper/build.py
 ```
 
-`run.py` writes `results/results.json`. `report.py` makes the table and the figure. `paper/build.py` fills the numbers into
+`run.py` writes `results/results.json`. `report.py` makes the tables and the figure. `paper/build.py` fills the numbers into
 `paper/template.md` and writes the manuscript and its PDF. `other_fits.py` is described below.
 
 ## Data
@@ -48,4 +48,5 @@ the median), or its shorter New Year period.
 
 The corrected model was also fitted with each other date from the 5th to the 28th in place of the 13th. Four of these 23 dates had
 P < 0.05 for their Fridays. Either the intervals are too narrow or some dates differ for other reasons.
-The audit of the first version, with the late reports of 2024 estimated, gave 1.05 (1.01 to 1.09) for the last fit.
+The audit of the first version, with the late reports of 2024 estimated, gave 1.05 (1.01 to 1.09) for a fit close to the last one, with the
+other covariates of the first version (snow depth, and rain and snow without logarithms).
